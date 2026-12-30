@@ -14,10 +14,9 @@ Welcome to my GitHub! I'm a data and software engineer based in Luxembourg, pass
 
 ## 💼 Professional Background
 
+- **Founder** @ Atync Data Platform
 - **Senior Data Engineer** @ Jetfly (Aviation Technology)
 - **Founder** @ Pancuria — AI venture for idea validation
-- **Consultant** @ BE DIGITALL
-- **Owner** @ Atync LLC (Consulting & Development)
 
 ## 🛠️ Skills & Technologies
 
